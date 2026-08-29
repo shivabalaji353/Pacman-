@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Compile and Run Pacman Game",
+			"command": "javac -d out -cp src src/java/game/GameLauncher.java && java -cp out java.game.GameLauncher",
+			"group": "build"
+		}
+	]
+}
